@@ -1,5 +1,6 @@
 #include <chrono>
 #include <cstdlib>
+#include <ctime>
 #include <iostream>
 #include <string>
 #include <thread>
@@ -13,6 +14,7 @@ void popup(const std::string &message) {
   system(command.c_str());
 }
 
+void randomEvent() { std::cout << "its gambling time"; }
 void openTerminal() { system("konsole &"); }
 
 int main() {
@@ -86,9 +88,23 @@ int main() {
       seconds++;
 
       if (seconds % 25 == 0) {
-        popup("i am watching you");
-      } else if (seconds % 60 == 0) {
+        popup("its gambling time!");
         system("konsole -e fastfetch &");
+        int Event = rand() % 3 + 1;
+        pause(5000);
+        if (Event == 1) {
+          popup("haha you got scammed");
+          popup("haha you got scammed");
+          popup("haha you got scammed");
+          popup("haha you got scammed");
+          popup("haha you got scammed");
+        } else if (Event == 2) {
+          popup("congrats you got a new terminal");
+          pause(2500);
+          system("konsole -e fastfetch &");
+        } else if (Event == 3) {
+          popup("theres a new file in your system!");
+        }
       }
     }
   }
