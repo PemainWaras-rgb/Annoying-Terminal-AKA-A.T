@@ -27,7 +27,7 @@ intentional, not a bug or malware.
     ./assistant
 
 ## Difficulty levels
-
+only annoying works for now i will add not annoying and mildly annoying later
 - **Not Annoying** — just a message, nothing else.
 - **Mildly Annoying** — a bit more text.
 - **Annoying** — popups and terminals every 25 seconds, with a random
