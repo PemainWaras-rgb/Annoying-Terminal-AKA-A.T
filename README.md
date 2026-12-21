@@ -4,6 +4,7 @@ A terminal program that gets progressively more annoying depending on
 the difficulty you choose.
 
 ## ⚠️ Warning
+This program for now will only run on linux
 
 Picking **"Annoying"** mode will repeatedly open popup windows and new
 terminal windows every 25 seconds, with random extra effects, until
